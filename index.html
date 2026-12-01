@@ -1,0 +1,182 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KAST — Build smarter. Spend better.</title>
+<meta name="description" content="حدد ميزانيتك واستخدامك، واحصل على تجميعة PC متوازنة ومتوافقة مع روابط بحث على Amazon.sa.">
+<meta property="og:title" content="KAST — Smart PC Builder"><meta property="og:description" content="كم ميزانيتك؟ ونحن نختار لك أفضل PC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238b5cf6'/%3E%3Cpath d='M10 8v16M10 16l9-8M10 16l9 8' stroke='white' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0a14;--s:#15121f;--s2:#1d1930;--b:#2b2645;--t:#ece9f7;--m:#9a94b8;--a:#8b5cf6;--a2:#b7a1fb;--ok:#34d399;--w:#fbbf24;--bad:#f87171;--v:#60a5fa;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t);font:400 16px/1.7 'IBM Plex Sans Arabic',system-ui,sans-serif;min-height:100%}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--a2);outline-offset:2px}
+.w{max-width:1080px;margin:0 auto;padding:0 18px}
+nav{display:flex;align-items:center;gap:6px;padding:12px 0;overflow-x:auto;white-space:nowrap}
+.logo{font-weight:700;font-size:22px;letter-spacing:.12em;margin-inline-end:auto;color:var(--a2)}
+nav a{padding:6px 12px;border-radius:10px;color:var(--m);font-size:14px}nav a:hover,nav a.on{background:var(--s2);color:var(--t)}
+h1{font-size:clamp(30px,6vw,52px);line-height:1.25;margin:.3em 0;font-weight:700}h2{font-size:24px;margin:1.6em 0 .6em}h3{margin:0 0 4px;font-size:17px}
+p{margin:.4em 0;color:var(--m)}
+.btn{background:var(--a);border:0;border-radius:12px;padding:11px 22px;font-weight:500;display:inline-flex;gap:8px;align-items:center;transition:transform .15s,background .15s}
+.btn:hover{background:#7c3aed;transform:translateY(-1px)}.btn.g{background:transparent;border:1px solid var(--b);color:var(--t)}.btn.g:hover{background:var(--s2)}.btn.sm{padding:7px 14px;font-size:14px}
+.card{background:var(--s);border:1px solid var(--b);border-radius:16px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.chip{border:1px solid var(--b);background:var(--s);border-radius:999px;padding:7px 15px;font-size:14px;display:inline-block;margin:0 0 8px 8px}
+.chip.on{background:var(--a);border-color:var(--a)}
+input,select{background:var(--s2);border:1px solid var(--b);color:var(--t);border-radius:10px;padding:10px 12px;font:inherit;width:100%}
+.bar{height:8px;border-radius:6px;background:var(--s2);overflow:hidden;display:flex}.bar i{display:block;height:100%}
+.st{display:inline-flex;gap:5px;align-items:center;font-size:13px;border-radius:8px;padding:2px 9px;background:var(--s2)}
+.ok{color:var(--ok)}.warn{color:var(--w)}.bad{color:var(--bad)}.verify{color:var(--v)}
+.hero{display:grid;gap:28px;grid-template-columns:1.1fr .9fr;align-items:center;padding:40px 0}
+@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.live{border-color:#4c3a8a;background:linear-gradient(160deg,#1a1530,var(--s))}
+input[type=range]{padding:0;accent-color:var(--a)}
+.ring{width:110px;height:110px;border-radius:50%;display:grid;place-items:center;flex:none}.ring b{background:var(--s);width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-size:28px}
+.sk{height:120px;border-radius:16px;background:linear-gradient(90deg,var(--s),var(--s2),var(--s));background-size:200% 100%;animation:sh 1.2s infinite}@keyframes sh{to{background-position:-200% 0}}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sp{justify-content:space-between}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 8px;border-bottom:1px solid var(--b);text-align:start;vertical-align:top}
+#toast{position:fixed;inset-inline:0;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:grid;place-items:center;pointer-events:none}
+#toast span{background:var(--s2);border:1px solid var(--a);padding:9px 18px;border-radius:12px;opacity:0;transition:opacity .25s}#toast.on span{opacity:1}
+dialog{background:var(--s);color:var(--t);border:1px solid var(--b);border-radius:18px;max-width:560px;width:92%;padding:18px}dialog::backdrop{background:#000a}
+details{border-bottom:1px solid var(--b);padding:12px 0}summary{cursor:pointer;font-weight:500}
+.steps{display:flex;gap:6px;margin:18px 0}.steps i{flex:1;height:5px;border-radius:4px;background:var(--b)}.steps i.on{background:var(--a)}
+.fade{animation:f .5s ease both}@keyframes f{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+footer{margin-top:60px;border-top:1px solid var(--b);padding:24px 0;color:var(--m);font-size:13px}
+</style></head><body>
+<div class="w"><nav aria-label="التنقل"><a class="logo" href="#home">KAST</a><a href="#home">الرئيسية</a><a href="#build">ابنِ PC</a><a href="#results">النتائج</a><a href="#compare">مقارنة</a><a href="#learn">تعلّم</a><a href="#about">عن KAST</a></nav>
+<main id="app"></main>
+<footer>KAST — Build smarter. Spend better. · جميع الأسعار والمواصفات في هذه النسخة بيانات تجريبية وليست أسعار السوق الحالية. KAST غير تابع لـ Amazon. <a href="#privacy">الخصوصية</a> · <a href="#terms">الشروط</a></footer></div>
+<div id="toast" role="status"><span></span></div><dialog id="dlg"></dialog>
+<script>
+const IC={cpu:'<rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>',gpu:'<rect x="2" y="7" width="20" height="10" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M16 10v4"/>',mb:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h3v3H8zM14 8h3M14 14h3M8 15h3"/>',ram:'<rect x="2" y="8" width="20" height="8" rx="1"/><path d="M6 16v3M10 16v3M14 16v3M18 16v3"/>',ssd:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="7" cy="12" r="1"/><path d="M11 12h6"/>',psu:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M13 8l-3 4h4l-3 4"/>',case:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 6h4M10 18h4"/>',cool:'<circle cx="12" cy="12" r="9"/><path d="M12 12c0-4 3-5 3-5M12 12c4 0 5 3 5 3M12 12c0 4-3 5-3 5M12 12c-4 0-5-3-5-3"/>',wifi:'<path d="M5 12a10 10 0 0114 0M8.5 15.5a5 5 0 017 0"/><circle cx="12" cy="19" r="1"/>',ok:'<path d="M20 6L9 17l-5-5"/>',warn:'<path d="M12 3l10 18H2zM12 10v5M12 18v.01"/>',bad:'<path d="M18 6L6 18M6 6l12 12"/>',verify:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 114 2c-1 .8-1.5 1.2-1.5 2.5M12 17v.01"/>',cart:'<circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h3l3 12h10l3-8H6"/>',swap:'<path d="M7 4L3 8l4 4M3 8h14M17 12l4 4-4 4M21 16H7"/>'};
+const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
+const CAT={cpu:['المعالج','c','CPU'],gpu:['كرت الشاشة','g','GPU'],mb:['اللوحة الأم','m','Motherboard'],ram:['الذاكرة','r','RAM'],ssd:['التخزين','s','SSD'],psu:['الباور','p','PSU'],case:['الكيس','k','Case'],cool:['التبريد','o','Cooler'],wifi:['Wi-Fi / Bluetooth','w','Wi-Fi']};
+// ---- بيانات تجريبية (SAMPLE DATA) — ليست أسعار السوق ----
+const P={
+cpu:[['Intel Core i3-12100','LGA1700',60,42,380,'Intel',1],['AMD Ryzen 5 5600','AM4',65,60,450,'AMD'],['Intel Core i5-12400F','LGA1700',65,64,560,'Intel'],['AMD Ryzen 5 7500F','AM5',65,72,700,'AMD'],['Intel Core i5-13400F','LGA1700',65,72,720,'Intel',0,1],['AMD Ryzen 7 7700','AM5',65,82,1000,'AMD'],['Intel Core i5-14600K','LGA1700',125,88,1150,'Intel',0,1],['AMD Ryzen 7 7800X3D','AM5',120,95,1650,'AMD'],['AMD Ryzen 9 7950X','AM5',170,100,2200,'AMD']].map(a=>({n:a[0],s:a[1],t:a[2],p:a[3],$:a[4],b:a[5],ig:a[6],bv:a[7]})),
+gpu:[['NVIDIA GeForce GTX 1650','NVIDIA',75,14,200,620],['AMD Radeon RX 6600','AMD',132,30,240,900],['NVIDIA GeForce RTX 4060','NVIDIA',115,40,240,1250],['AMD Radeon RX 7700 XT','AMD',245,56,267,1750],['NVIDIA GeForce RTX 4070 SUPER','NVIDIA',220,72,244,2700],['AMD Radeon RX 7900 XTX','AMD',355,90,287,3900],['NVIDIA GeForce RTX 4090','NVIDIA',450,100,336,7500]].map(a=>({n:a[0],b:a[1],t:a[2],p:a[3],len:a[4],$:a[5]})),
+mb:[['ASRock B450M (AM4)','AM4','DDR4','mATX',90,2,0,340],['MSI PRO B660M-A (DDR4)','LGA1700','DDR4','mATX',100,2,0,430,1],['Gigabyte B760M (DDR4)','LGA1700','DDR4','mATX',110,2,0,480],['ASUS B760M (DDR5, Wi-Fi)','LGA1700','DDR5','mATX',120,2,1,760],['MSI B650M (Wi-Fi)','AM5','DDR5','mATX',130,2,1,780],['Gigabyte B650 Gaming X AX','AM5','DDR5','ATX',160,3,1,920],['MSI Z790 (DDR5, Wi-Fi)','LGA1700','DDR5','ATX',200,3,1,1100],['ASUS X670E (Wi-Fi)','AM5','DDR5','ATX',200,4,1,1600]].map(a=>({n:a[0],s:a[1],mem:a[2],f:a[3],vrm:a[4],m2:a[5],w:a[6],$:a[7],bv:a[8]})),
+ram:[['16GB DDR4-3200','DDR4',16,150],['32GB DDR4-3200','DDR4',32,280],['16GB DDR5-5600','DDR5',16,220],['32GB DDR5-6000','DDR5',32,380]].map(a=>({n:a[0],type:a[1],gb:a[2],$:a[3]})),
+ssd:[['500GB NVMe SSD',500,180],['1TB NVMe SSD',1000,280],['2TB NVMe SSD',2000,520]].map(a=>({n:a[0],gb:a[1],$:a[2]})),
+psu:[['450W 80+ Bronze',450,200],['550W 80+ Bronze',550,260],['650W 80+ Gold',650,340],['750W 80+ Gold',750,430],['850W 80+ Gold',850,560],['1000W 80+ Gold',1000,820]].map(a=>({n:a[0],w:a[1],$:a[2]})),
+case:[['Compact mATX Case',0,300,160,230,1],['Mid-Tower ATX Case',1,380,170,330],['Premium ATX Case',1,420,185,520]].map(a=>({n:a[0],atx:a[1],gpu:a[2],cool:a[3],$:a[4],sm:a[5]})),
+cool:[['المبرد المرفق مع المعالج',65,0,0],['Single Tower Air Cooler',150,155,130],['Dual Tower Air Cooler',220,165,220]].map(a=>({n:a[0],t:a[1],h:a[2],$:a[3]})),
+wifi:[{n:'Wi-Fi 6 + Bluetooth PCIe Card',$:90}]};
+Object.keys(P).forEach(c=>P[c].forEach((p,i)=>{p.id=CAT[c][1]+i;p.cat=c}));
+const U={game:['ألعاب',[.35,.6,.05]],prog:['برمجة',[.6,.1,.3]],stream:['بث',[.5,.4,.1]],gs:['ألعاب + بث',[.45,.5,.05]],video:['مونتاج فيديو',[.5,.35,.15]],design:['تصميم جرافيك',[.45,.4,.15]],r3d:['رندر 3D',[.3,.6,.1]],ai:['ذكاء اصطناعي',[.15,.75,.1]],study:['دراسة',[.7,.1,.2],1],office:['مكتبي',[.7,.1,.2],1],daily:['استخدام يومي',[.7,.1,.2],1],multi:['متعدد الأغراض',[.45,.4,.15]]};
+const INC={monitor:['الشاشة',600],kb:['لوحة المفاتيح',120],mouse:['الماوس',90],head:['السماعة',180],win:['Windows',450]};
+const PRE=[[1500,'أقل من 1,500',0],[1500,'1,500 – 2,500',2500],[2500,'2,500 – 3,500',3500],[3500,'3,500 – 5,000',5000],[5000,'5,000 – 7,000',7000],[7000,'7,000 – 10,000',10000],[10000,'10,000 وأكثر',20000]];
+const TG=[['wifi','Wi-Fi / Bluetooth مطلوب'],['quiet','هدوء الجهاز مهم'],['small','حجم صغير'],['extra','مساحة تخزين إضافية'],['upg','قابلية الترقية'],['low','استهلاك كهربائي منخفض'],['rgb','RGB'],['norgb','بدون RGB'],['min','تصميم Minimal'],['gam','تصميم Gaming']];
+const GLOS={CPU:'المعالج: عقل الجهاز، ينفّذ التعليمات. مهم للبرمجة والمونتاج وسرعة النظام.',GPU:'كرت الشاشة: يرسم الصورة. هو أهم قطعة للألعاب والرندر والذكاء الاصطناعي.',RAM:'الذاكرة: مساحة عمل سريعة ومؤقتة. 16GB تكفي غالبًا، و32GB للأعمال الثقيلة.',SSD:'التخزين: يحفظ ملفاتك وويندوز. NVMe أسرع من SATA.',PSU:'الباور: يغذّي القطع بالكهرباء. اختر واط أعلى من حاجتك بهامش أمان.',Motherboard:'اللوحة الأم: تربط كل القطع. لازم تطابق مقبس المعالج ونوع الذاكرة.'};
+const $=s=>document.querySelector(s),fm=n=>Math.round(n).toLocaleString('en-US')+' ر.س',lbl=['Compatible','Warning','Needs Verification','Incompatible'],ST={ok:['Compatible','ok'],warn:['Warning','warn'],verify:['Needs Verification','verify'],bad:['Incompatible','bad']};
+const ls={g(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toast=m=>{const t=$('#toast');t.firstElementChild.textContent=m;t.className='on';setTimeout(()=>t.className='',2200)};
+let S=ls.g('kast_prefs',{min:2500,max:3500,use:[],res:'1080p',gt:'comp',fav:[],gpuB:'',cpuB:'',t:{},inc:{}}),step=0,B=null,beg=false;
+const sv=()=>ls.s('kast_prefs',S);
+// ---- إعدادات من التفضيلات ----
+function cfgOf(S){const u=S.use.length?S.use:['multi'];let w=[0,0,0];u.forEach(k=>U[k][1].forEach((x,i)=>w[i]+=x/u.length));
+const gm=u.some(k=>k=='game'||k=='gs');let ms=0;if(gm){if(S.res=='1440p'){w[1]*=1.2;ms=40}if(S.res=='4K'){w[1]*=1.5;ms=70}if(S.gt=='comp'){w[0]*=1.2;w[1]*=.85}else w[1]*=1.15}
+const z=w[0]+w[1]+w[2],inc=Object.keys(S.inc).filter(k=>S.inc[k]).reduce((a,k)=>a+INC[k][1],0);
+return{w:w.map(x=>x/z),light:u.every(k=>U[k][2]),heavy:u.some(k=>['prog','video','design','r3d','ai'].includes(k)),ms,inc,eff:S.max-inc,max:S.max,small:S.t.small,quiet:S.t.quiet,extra:S.t.extra,upg:S.t.upg,low:S.t.low,wifi:S.t.wifi,gpuB:S.gpuB,cpuB:S.cpuB,u}}
+const tot=b=>Object.values(b).filter(Boolean).reduce((a,p)=>a+p.$,0);
+function mk(c,g,f){const mb=P.mb.filter(m=>m.s==c.s&&m.vrm>=c.t&&(!f.small||m.f=='mATX')).sort((a,b)=>a.$-b.$)[0];if(!mb)return;
+const gb=f.heavy||f.eff>7000?32:16,ram=P.ram.find(r=>r.type==mb.mem&&r.gb==gb),sg=f.extra?2000:f.heavy?1000:f.eff<2500?500:1000,ssd=P.ssd.find(s=>s.gb>=sg);
+const need=c.t+(g?g.t:0)+120+(f.upg?150:0),psu=P.psu.find(p=>p.w>=need);if(!psu)return;
+const cool=P.cool.find(k=>k.t>=c.t&&!(f.quiet&&!k.h));if(!cool)return;
+const cs=P.case.filter(k=>(mb.f=='mATX'||k.atx)&&k.gpu>=(g?g.len:0)+10&&k.cool>=cool.h&&(!f.small||k.sm)).sort((a,b)=>a.$-b.$)[0];if(!cs)return;
+return{cpu:c,gpu:g,mb,ram,ssd,psu,case:cs,cool,wifi:f.wifi&&!mb.w?P.wifi[0]:null}}
+const pf=(b,f)=>f.w[0]*b.cpu.p+f.w[1]*(b.gpu?b.gpu.p:10)+f.w[2]*Math.min(100,b.ram.gb/32*100);
+function gen(f,mx,ms=f.ms){let best;for(const c of P.cpu)for(const g of [null,...P.gpu]){if(!g&&!c.ig)continue;if(f.cpuB&&c.b!=f.cpuB)continue;if(g&&f.gpuB&&g.b!=f.gpuB)continue;if(g&&g.p<ms)continue;
+const b=mk(c,g,f);if(!b)continue;const t=tot(b);if(t>mx)continue;let p=pf(b,f);if(f.light)p=Math.min(p,58);
+let s=p+(f.light?-t/mx*8:t/mx*4)+(f.upg&&(b.mb.mem=='DDR5')?4:0)-(f.low?(c.t+(g?g.t:0))/60:0);if(!best||s>best.s)best={b,t,s,p}}return best}
+// ---- Compatibility Engine (منفصل عن التوصية) ----
+function check(b){const o=[],r=(k,c,st,msg)=>o.push({k,c,st,msg}),{cpu,gpu,mb,ram,psu,cool}=b,cs=b.case;
+cpu.s==mb.s?r('المقبس',['cpu','mb'],'ok',`${cpu.s} يطابق اللوحة.`):r('المقبس',['cpu','mb'],'bad',`المعالج ${cpu.s} واللوحة ${mb.s}.`);
+cpu.bv&&mb.bv?r('BIOS',['cpu','mb'],'verify','قد تحتاج اللوحة تحديث BIOS لدعم هذا المعالج؛ تحقق من قائمة الدعم عند الشراء.'):r('BIOS',['mb'],'ok','لا توجد ملاحظة دعم BIOS في البيانات.');
+ram.type==mb.mem?r('الذاكرة',['ram','mb'],'ok',`${ram.type} مدعومة.`):r('الذاكرة',['ram','mb'],'bad',`${ram.type} لا تناسب لوحة ${mb.mem}.`);
+mb.f=='ATX'&&!cs.atx?r('حجم اللوحة',['mb','case'],'bad','لوحة ATX لا تتسع في الكيس.'):r('حجم اللوحة',['mb','case'],'ok',`${mb.f} يتسع في الكيس.`);
+if(gpu)gpu.len+10<=cs.gpu?r('طول الكرت',['gpu','case'],'ok',`${gpu.len}مم ضمن ${cs.gpu}مم.`):r('طول الكرت',['gpu','case'],'bad',`الكرت ${gpu.len}مم والكيس يتسع ${cs.gpu}مم.`);
+cool.h?(cool.h<=cs.cool?r('ارتفاع المبرد',['cool','case'],cs.cool-cool.h<8?'warn':'ok',`المبرد ${cool.h}مم والمتاح ${cs.cool}مم.`):r('ارتفاع المبرد',['cool','case'],'bad','المبرد أطول من المتاح في الكيس.')):0;
+cool.t>=cpu.t?r('التبريد',['cool','cpu'],'ok',`يتحمل حتى ${cool.t}W والمعالج ${cpu.t}W.`):r('التبريد',['cool','cpu'],'bad','المبرد أضعف من حرارة المعالج.');
+const need=cpu.t+(gpu?gpu.t:0)+120;psu.w>=need*1.15?r('قدرة الباور',['psu'],'ok',`${psu.w}W مقابل حاجة تقديرية ${need}W.`):psu.w>=need?r('قدرة الباور',['psu'],'warn','الهامش ضيق للترقية.'):r('قدرة الباور',['psu'],'bad',`الباور ${psu.w}W أقل من ${need}W المطلوبة.`);
+gpu&&gpu.t>=300?r('وصلات الطاقة',['psu','gpu'],'verify','الكرت يحتاج وصلات طاقة محددة؛ تأكد من الكابلات في الباور.'):r('وصلات الطاقة',['psu'],'ok','لا توجد متطلبات خاصة في البيانات.');
+mb.m2>=1?r('التخزين',['ssd','mb'],'ok',`اللوحة فيها ${mb.m2} منافذ M.2.`):r('التخزين',['ssd','mb'],'bad','لا يوجد منفذ M.2.');return o}
+const worst=a=>['bad','verify','warn','ok'].find(s=>a.some(x=>x.st==s))||'ok';
+function bal(b,f,t){const ck=check(b),n=s=>ck.filter(x=>x.st==s).length,fit=Math.min(100,pf(b,f)/(f.light?55:85)*100),cp=Math.max(0,100-25*n('bad')-10*n('warn')-6*n('verify')),u=t/f.eff,bu=Math.max(0,100-Math.abs(u-.95)*200),
+up=Math.min(100,45+(b.mb.mem=='DDR5'?20:0)+(b.psu.w>=(b.cpu.t+(b.gpu?b.gpu.t:0)+270)?15:0)+(b.case.atx?10:0)+(b.mb.m2>=3?10:0)),dq=55;
+const parts=[['ملاءمة الاستخدام',fit],['التوافق',cp],['توازن الميزانية',bu],['الترقية',up],['جودة البيانات',dq]];return{ck,parts,total:Math.round(.3*fit+.2*cp+.2*bu+.15*up+.15*dq)}}
+// ---- Share ----
+const enc=b=>Object.keys(CAT).filter(c=>b[c]).map(c=>b[c].id).join('');
+const dec=s=>{const b={};(s.match(/[a-z]\d+/g)||[]).forEach(t=>{const c=Object.keys(CAT).find(k=>CAT[k][1]==t[0]);if(c&&P[c][+t.slice(1)])b[c]=P[c][+t.slice(1)]});return b.cpu&&b.mb&&b.ram&&b.ssd&&b.psu&&b.case&&b.cool?(b.gpu=b.gpu||null,b.wifi=b.wifi||null,b):null};
+const link=b=>location.href.split('#')[0]+'#x-'+enc(b);
+// ---- Views ----
+const V={};
+function route(){const h=location.hash.slice(1)||'home';document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+h));
+if(h.startsWith('x-')){const b=dec(h.slice(2));if(b){const f=cfgOf({...S,use:[]});const t=tot(b);f.eff=t/.95;B={b,t,f,name:'تجميعة مشاركة',shared:1};return V.results()}}
+($('#app').innerHTML='',(V[h]||V.home)());window.scrollTo(0,0)}
+const go=h=>location.hash=h;
+V.home=()=>{$('#app').innerHTML=`<section class="hero fade"><div><h1>كم ميزانيتك؟ ونحن نختار لك أفضل PC.</h1><p style="font-size:18px">حدد ميزانيتك واستخدامك، واحصل على تجميعة متوازنة، متوافقة، ومناسبة لك بدون تعقيد.</p><div class="row" style="margin-top:18px"><button class="btn" onclick="go('build')">ابنِ تجميعتك</button><button class="btn g" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">كيف يعمل KAST؟</button></div></div>
+<div class="card live"><label for="hb"><b>جرّب الآن: ميزانية للألعاب</b></label><input id="hb" type="range" min="1500" max="12000" step="100" value="4000" oninput="live(this.value)"><div id="lv"></div></div></section>
+<h2 id="how">كيف يعمل KAST؟</h2><div class="grid"><div class="card"><h3>1. تحدد ميزانيتك واستخدامك</h3><p>أي مبلغ تريده، واستخدام واحد أو أكثر، وتفضيلات اختيارية.</p></div><div class="card"><h3>2. نختار من قاعدة قطع</h3><p>الخوارزمية تقيّم قطعًا ومواصفاتها، وتفحص التوافق بمحرك مستقل.</p></div><div class="card"><h3>3. تراجع وتعدّل وتشتري</h3><p>غيّر أي قطعة وشاهد أثرها، ثم افتح البحث على Amazon.sa.</p></div></div>
+<h2>لماذا KAST؟</h2><div class="grid"><div class="card"><h3>صريح بالبيانات</h3><p>إذا كانت البيانات ناقصة نكتب "يحتاج تحقق" بدل ادعاء التوافق.</p></div><div class="card"><h3>لا يجبرك على تجميعة سيئة</h3><p>إذا لم تكفِ الميزانية نخبرك بالفرق الفعلي المطلوب.</p></div><div class="card"><h3>يشرح قراراته</h3><p>كل اختيار له سبب مبني على مواصفات القطعة.</p></div></div>
+<h2>الأسئلة الشائعة</h2><details><summary>هل الأسعار حقيقية؟</summary><p>لا. هذه النسخة تستخدم بيانات تجريبية موسومة، وتُربط لاحقًا بمصدر أسعار موثوق.</p></details><details><summary>كيف تعمل روابط الشراء؟</summary><p>رابط بحث على Amazon.sa باسم القطعة، ولا نخترع روابط منتجات مباشرة.</p></details><details><summary>هل الأداء مضمون؟</summary><p>لا. أي أداء معروض استرشادي ويتأثر بإعدادات اللعبة والتحديثات.</p></details>`;live(4000)};
+window.live=v=>{const f=cfgOf({min:0,max:+v,use:['game'],res:'1080p',gt:'comp',t:{},inc:{}}),r=gen(f,f.eff);$('#lv').innerHTML=r?`<p style="font-size:26px;color:var(--t);margin:6px 0"><b>${fm(+v)}</b></p><div class="bar">${['cpu','gpu','mb','ram','ssd','psu','case','cool'].map((c,i)=>r.b[c]?`<i style="width:${r.b[c].$/r.t*100}%;background:hsl(262 ${40+i*7}% ${35+i*5}%)"></i>`:'').join('')}</div><p>${r.b.cpu.n}<br>${r.b.gpu?r.b.gpu.n:'بدون كرت منفصل'}<br><small>مجموع تجريبي: ${fm(r.t)}</small></p>`:`<p>لا توجد تجميعة مناسبة بهذه الميزانية في البيانات.</p>`};
+V.build=()=>{const st=['الميزانية','الاستخدام',...(S.use.some(u=>u=='game'||u=='gs')?['الألعاب']:[]),'التفضيلات','الميزانية تشمل'];const k=st[step];
+let h=`<h2>ابنِ تجميعتك</h2><div class="steps">${st.map((_,i)=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div><div class="card fade"><h3>${k}</h3>`;
+if(k=='الميزانية')h+=`<div class="row" style="margin:12px 0">${PRE.map(p=>`<button class="chip" onclick="pre(${p[0]},${p[2]||p[0]})">${p[1]} ر.س</button>`).join('')}</div><div class="grid"><label>الحد الأدنى (SAR)<input id="mn" type="number" min="0" value="${S.min}"></label><label>الحد الأقصى (SAR)<input id="mx" type="number" min="0" value="${S.max}"></label></div><p>الخيارات السريعة أمثلة؛ اكتب أي ميزانية.</p><p id="er" class="bad"></p>`;
+if(k=='الاستخدام')h+=`<p>اختر استخدامًا أو أكثر.</p>${Object.entries(U).map(([i,v])=>`<button class="chip ${S.use.includes(i)?'on':''}" aria-pressed="${S.use.includes(i)}" onclick="tg('use','${i}')">${v[0]}</button>`).join('')}`;
+if(k=='الألعاب')h+=`<p>الدقة</p>${['1080p','1440p','4K'].map(r=>`<button class="chip ${S.res==r?'on':''}" onclick="S.res='${r}';rr()">${r}</button>`).join('')}<p>نوع الألعاب</p><button class="chip ${S.gt=='comp'?'on':''}" onclick="S.gt='comp';rr()">ألعاب تنافسية</button><button class="chip ${S.gt=='aaa'?'on':''}" onclick="S.gt='aaa';rr()">ألعاب AAA</button><p>ألعابك المفضلة</p>${['Valorant','CS2','Fortnite','Cyberpunk 2077','GTA V','Elden Ring','Call of Duty','Minecraft'].map(g=>`<button class="chip ${S.fav.includes(g)?'on':''}" onclick="tg('fav','${g}')">${g}</button>`).join('')}<p>الأداء الفعلي يتأثر بإعدادات اللعبة والتحديثات، وأي تقدير استرشادي.</p>`;
+if(k=='التفضيلات')h+=`<div class="grid"><label>كرت الشاشة<select onchange="S.gpuB=this.value"><option value="">بدون تفضيل</option><option ${S.gpuB=='NVIDIA'?'selected':''}>NVIDIA</option><option ${S.gpuB=='AMD'?'selected':''}>AMD</option></select></label><label>المعالج<select onchange="S.cpuB=this.value"><option value="">بدون تفضيل</option><option ${S.cpuB=='Intel'?'selected':''}>Intel</option><option ${S.cpuB=='AMD'?'selected':''}>AMD</option></select></label></div><div style="margin-top:12px">${TG.map(t=>`<button class="chip ${S.t[t[0]]?'on':''}" aria-pressed="${!!S.t[t[0]]}" onclick="S.t['${t[0]}']=!S.t['${t[0]}'];rr()">${t[1]}</button>`).join('')}</div><p>كل شيء اختياري. خيارات الشكل (RGB/التصميم) تُحفظ لكنها لا تفلتر البيانات التجريبية بعد.</p>`;
+if(k=='الميزانية تشمل')h+=`<p>هل ميزانيتك للكمبيوتر فقط؟ علّم ما تريد شمله (تُخصم بأسعار تقديرية).</p>${Object.entries(INC).map(([i,v])=>`<button class="chip ${S.inc[i]?'on':''}" aria-pressed="${!!S.inc[i]}" onclick="S.inc['${i}']=!S.inc['${i}'];rr()">${v[0]} (~${v[1]})</button>`).join('')}`;
+h+=`</div><div class="row sp" style="margin-top:14px"><button class="btn g" ${step?'':'disabled'} onclick="nx(-1)">السابق</button><button class="btn" onclick="nx(1,${st.length})">${step==st.length-1?'اعرض التجميعة':'التالي'}</button></div>`;$('#app').innerHTML=h};
+window.rr=()=>{sv();V.build()};window.pre=(a,b)=>{S.min=a==1500&&b==1500?0:a;S.max=b;sv();V.build()};
+window.tg=(k,v)=>{const a=S[k],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);rr()};
+window.nx=(d,n)=>{if(d>0&&step==0){const a=+$('#mn').value||0,b=+$('#mx').value;if(!(b>0)||a>b){$('#er').textContent='أدخل حدًا أقصى أكبر من صفر وأكبر من أو يساوي الحد الأدنى.';return}S.min=a;S.max=b}
+if(d>0&&step==1&&!S.use.length){S.use=['multi'];toast('تم اختيار: متعدد الأغراض')}
+if(d>0&&step==n-1)return run();step=Math.max(0,step+d);rr()};
+function run(){$('#app').innerHTML='<h2>نبني تجميعتك…</h2><div class="sk"></div><br><div class="sk"></div>';sv();setTimeout(()=>{const f=cfgOf(S);let note='',r=gen(f,f.eff);if(!r&&f.ms){r=gen(f,f.eff,0);note='لم نجد كرتًا يحقق الدقة المختارة ضمن ميزانيتك، فاخترنا أفضل بديل.'}
+if(!r){const c=gen(f,1e9,0);B={fail:1,f,c};}else{B={b:r.b,t:r.t,f,name:'تجميعة KAST — '+f.u.map(u=>U[u][0]).join(' + '),note};const up=gen(f,f.eff*1.15);B.opt=up&&up.t>r.t?{extra:up.t-r.t,gain:Math.round((up.p-r.p)/Math.max(1,r.p)*100),b:up.b}:null}
+if(location.hash=='#results')V.results();else go('results')},700)}
+const rsn=(c,b)=>({cpu:()=>`${b.cpu.n}: ${b.cpu.t}W على ${b.cpu.s}، وتقييمه الداخلي ${b.cpu.p}/100، اخترناه ليتوازن مع باقي القطع.`,gpu:()=>b.gpu?`${b.gpu.n}: ${Math.round(b.gpu.$/tot(b)*100)}% من السعر، وتقييمه الداخلي ${b.gpu.p}/100.`:'المعالج فيه رسوميات مدمجة تكفي الاستخدام الخفيف.',mb:()=>`${b.mb.n}: تطابق ${b.mb.s} و${b.mb.mem}، وتتحمل ${b.cpu.t}W من المعالج.`,ram:()=>`${b.ram.n}: ${b.ram.gb}GB تناسب الاستخدام المحدد.`,ssd:()=>`${b.ssd.n}: مساحة ${b.ssd.gb}GB.`,psu:()=>`${b.psu.n}: أعلى من حاجة تقديرية للنظام.`,case:()=>`${b.case.n}: يتسع للكرت واللوحة والمبرد المختارين.`,cool:()=>b.cool.h?`${b.cool.n}: يتحمل ${b.cool.t}W.`:'يكفي معالجًا بقدرة '+b.cpu.t+'W.',wifi:()=>'اللوحة بدون Wi-Fi، فأضفنا كرتًا لطلبك.'}[c]());
+const spec=(c,p)=>({cpu:`${p.s} · ${p.t}W`,gpu:`${p.t}W · ${p.len}مم`,mb:`${p.s} · ${p.mem} · ${p.f}`,ram:`${p.type} · ${p.gb}GB`,ssd:`NVMe · ${p.gb}GB`,psu:`${p.w}W`,case:p.atx?'ATX':'mATX',cool:p.h?`ارتفاع ${p.h}مم`:'مرفق',wifi:'Wi-Fi 6 + BT'}[c]);
+V.results=()=>{if(!B){$('#app').innerHTML=`<div class="card" style="margin-top:20px"><h3>لا توجد تجميعة بعد</h3><p>أجب عن أسئلة قصيرة لنبني تجميعتك.</p><button class="btn" onclick="go('build')">ابدأ البناء</button></div>`;return}
+if(B.fail){const nd=tot(B.c.b)-B.f.eff;$('#app').innerHTML=`<div class="card" style="margin-top:20px;border-color:var(--w)"><h3>الميزانية غير كافية لتجميعة مناسبة</h3><p>أقل تجميعة متوافقة في بياناتنا التجريبية تكلّف ${fm(tot(B.c.b))}، أي أعلى بـ ${fm(nd)} من ميزانيتك المتاحة للجهاز. رفع الميزانية قليلًا قد يحسّن النتيجة.</p><div class="row"><button class="btn" onclick="B.b=B.c.b;B.t=tot(B.c.b);B.name='أفضل خيار قريب';B.fail=0;V.results()">اعرض أقرب خيار</button><button class="btn g" onclick="go('build')">عدّل الميزانية</button></div></div>`;return}
+const{b,t,f}=B,x=bal(b,f,t),rem=f.eff-t,cats=Object.keys(CAT).filter(c=>b[c]),stw=worst(x.ck);
+$('#app').innerHTML=`<div class="fade"><div class="row sp" style="margin-top:20px"><div><h1 style="font-size:28px;margin:0">${B.name}</h1><p>${B.shared?'تجميعة مفتوحة من رابط (أوزان افتراضية)':`ميزانية ${fm(S.min)} – ${fm(S.max)}`} · بيانات تجريبية</p></div><div class="row"><button class="btn sm" onclick="sav()">حفظ</button><button class="btn sm g" onclick="cp()">نسخ</button><button class="btn sm g" onclick="sh()">مشاركة</button><button class="btn sm g" onclick="go('build')">إعادة البناء</button><button class="btn sm g" disabled title="قريبًا">تصدير PDF قريبًا</button></div></div>
+${B.note?`<p class="warn">${B.note}</p>`:''}
+<div class="grid" style="margin-top:14px"><div class="card"><p>الإجمالي (سعر تجريبي)</p><h3 style="font-size:26px">${fm(t)}</h3><div class="bar"><i style="width:${Math.min(100,t/f.eff*100)}%;background:var(--a)"></i></div><p>استُخدم ${Math.round(t/f.eff*100)}% · ${rem>=0?'المتبقي '+fm(rem):'تجاوز '+fm(-rem)}${f.inc?` · بعد خصم ${fm(f.inc)} للملحقات`:''}</p></div>
+<div class="card row"><div class="ring" style="background:conic-gradient(var(--a) ${x.total*3.6}deg,var(--s2) 0)"><b>${x.total}</b></div><div><h3>KAST Balance Score</h3><p>مؤشر داخلي استرشادي وليس اختبارًا علميًا.</p></div></div>
+<div class="card"><h3>التوافق</h3><span class="st ${ST[stw][1]}">${ic(stw)} ${ST[stw][0]}</span><p>${x.ck.filter(c=>c.st!='ok').length?'توجد '+x.ck.filter(c=>c.st!='ok').length+' ملاحظات أدناه.':'كل الفحوصات سليمة بحسب البيانات المتاحة.'}</p></div></div>
+<div class="card" style="margin-top:14px">${x.parts.map(p=>`<div class="row" style="margin:6px 0"><span style="width:130px;font-size:14px">${p[0]}</span><div class="bar" style="flex:1"><i style="width:${Math.min(100,p[1])}%;background:var(--a2)"></i></div></div>`).join('')}</div>
+${B.opt?`<div class="card" style="margin-top:14px"><h3>Smart Budget Optimizer</h3><p>بزيادة ${fm(B.opt.extra)} تقريبًا يرتفع التقييم الداخلي للأداء نحو ${B.opt.gain}% (${B.opt.b.cpu.n}${B.opt.b.gpu?' + '+B.opt.b.gpu.n:''}). ${B.opt.gain<8?'الفرق ضئيل، ويمكنك البقاء على ميزانيتك.':'الفرق ملموس إن كانت الزيادة ممكنة.'}</p></div>`:''}
+<h2>القطع</h2><div class="grid">${cats.map(c=>{const p=b[c],ck=x.ck.filter(k=>k.c.includes(c)),w=worst(ck);return`<div class="card"><div class="row sp"><span class="row" style="color:var(--a2)">${ic(c)}<small>${CAT[c][2]}</small></span><span class="st ${ST[w][1]}">${ic(w)} ${ST[w][0]}</span></div><h3 style="margin-top:8px">${p.n}</h3><p>${CAT[c][0]} · ${spec(c,p)}</p><p style="color:var(--t);font-weight:500">${fm(p.$)} <small style="color:var(--w)">سعر تجريبي</small></p><p><small>${rsn(c,b)}</small></p>${beg&&GLOS[CAT[c][2]]?`<p class="verify"><small>${GLOS[CAT[c][2]]}</small></p>`:''}${ck.filter(k=>k.st!='ok').map(k=>`<p class="${ST[k.st][1]}"><small>${k.k}: ${k.msg}</small></p>`).join('')}<div class="row"><a class="btn sm" href="https://www.amazon.sa/s?k=${encodeURIComponent(p.n)}" target="_blank" rel="noopener noreferrer">${ic('cart')} عرض على أمازون</a>${B.shared?'':`<button class="btn sm g" onclick="swp('${c}')">${ic('swap')} تغيير القطعة</button>`}</div></div>`}).join('')}</div>
+<h2>فحوصات التوافق</h2><div class="card" style="overflow-x:auto"><table>${x.ck.map(k=>`<tr><td>${k.k}</td><td class="${ST[k.st][1]}">${ST[k.st][0]}</td><td>${k.msg}</td><td><small>مصدر: بيانات تجريبية</small></td></tr>`).join('')}</table></div>
+<h2>Explain My Build</h2><div class="card">${expl(b,t,f)}</div>
+<div class="row" style="margin-top:14px"><button class="btn sm g" onclick="beg=!beg;V.results()">وضع المبتدئين: ${beg?'مفعّل':'متوقف'}</button></div></div>`};
+function expl(b,t,f){const cs=b.cpu.$/t*100,gs=b.gpu?b.gpu.$/t*100:0,st=[],lim=[];
+if(b.gpu&&f.w[1]>f.w[0])st.push('الأولوية في أهدافك للكرت، لذلك أخذ '+Math.round(gs)+'% من السعر، ثم اخترنا معالجًا يوازنه ('+Math.round(cs)+'%).');else st.push('المعالج أخذ '+Math.round(cs)+'% من السعر لأن استخدامك يعتمد عليه أكثر'+(b.gpu?'، والكرت '+Math.round(gs)+'%.':'.'));
+b.mb.mem=='DDR5'?st.push('منصة '+b.mb.s+' بذاكرة DDR5 تعطي مجال ترقية أفضل.'):lim.push('منصة DDR4 اقتصادية لكن ترقيتها المستقبلية أضيق.');
+b.ram.gb<32&&lim.push('ذاكرة 16GB كافية للاستخدام العام وقد تضيق في الأعمال الثقيلة.');!b.gpu&&lim.push('لا يوجد كرت منفصل، فالألعاب الحديثة غير مناسبة.');
+const sv=[`اللوحة الأرخص التي تتحمل المعالج (${b.cpu.t}W) فقط.`,b.cool.h?'':'استُخدم المبرد المرفق لتوفير المبلغ.'].filter(Boolean);
+return`<p><b>لماذا هذا المعالج؟</b> ${rsn('cpu',b)}</p><p><b>لماذا هذا الكرت؟</b> ${rsn('gpu',b)}</p><p><b>لماذا هذه اللوحة؟</b> ${rsn('mb',b)}</p><p><b>أين وفّرنا؟</b> ${sv.join(' ')}</p><p><b>نقاط القوة:</b> ${st.join(' ')}</p><p><b>الحدود:</b> ${lim.join(' ')||'لا حدود بارزة في البيانات الحالية.'} الأداء الفعلي يتأثر بإعدادات الألعاب والتحديثات.</p>`}
+// ---- Upgrade Impact ----
+window.swp=c=>{const f=B.f,base=bal(B.b,f,B.t).total;$('#dlg').innerHTML=`<h3>تغيير ${CAT[c][0]}</h3><div style="max-height:60vh;overflow:auto">${(c=='gpu'?[null,...P.gpu]:P[c]).map((p,i)=>{const nb={...B.b,[c]:p},nt=tot(nb),x=bal(nb,f,nt),w=worst(x.ck),cur=B.b[c]===p;return`<div class="card row sp" style="margin:8px 0"><div><b>${p?p.n:'بدون كرت منفصل'}</b><br><small>${nt-B.t>=0?'+':''}${fm(nt-B.t)} · توازن ${x.total-base>=0?'+':''}${x.total-base} · <span class="${ST[w][1]}">${ST[w][0]}</span></small></div><button class="btn sm ${cur?'g':''}" ${cur?'disabled':''} onclick="ap('${c}',${p?P[c].indexOf(p):-1})">اختيار</button></div>`}).join('')}</div><button class="btn g sm" onclick="$('#dlg').close()">إغلاق</button>`;$('#dlg').showModal()};
+window.ap=(c,i)=>{B.b={...B.b,[c]:i<0?null:P[c][i]};B.t=tot(B.b);B.opt=null;$('#dlg').close();V.results();toast('تم تغيير القطعة')};
+// ---- Save / copy / compare ----
+const info=()=>({name:B.name,code:enc(B.b),use:B.f.u.map(u=>U[u][0]).join(' + '),t:B.t,s:bal(B.b,B.f,B.t).total,d:new Date().toLocaleDateString('en-GB')});
+window.sav=()=>{if(!B||B.fail)return;const a=ls.g('kast_saved',[]);a.unshift(info());ls.s('kast_saved',a.slice(0,12));toast('تم حفظ التجميعة')};
+const copy=async(t,m)=>{try{await navigator.clipboard.writeText(t);toast(m)}catch(e){toast('تعذّر النسخ تلقائيًا')}};
+window.cp=()=>copy(`${B.name}\n`+Object.keys(CAT).filter(c=>B.b[c]).map(c=>`${CAT[c][2]}: ${B.b[c].n}`).join('\n')+`\nالإجمالي التجريبي: ${fm(B.t)}`,'تم نسخ التجميعة');
+window.sh=()=>copy(link(B.b),'تم نسخ رابط المشاركة');
+V.compare=()=>{const a=ls.g('kast_saved',[]);if(B&&!B.fail&&!B.shared)a.unshift({...info(),name:'الحالية'});
+if(a.length<2){$('#app').innerHTML=`<div class="card" style="margin-top:20px"><h3>تحتاج تجميعتين للمقارنة</h3><p>ابنِ تجميعة واحفظها، ثم عدّل تفضيلاتك واحفظ أخرى.</p><button class="btn" onclick="go('build')">ابنِ تجميعة</button></div>`;return}
+const o=a.map((x,i)=>`<option value="${i}">${x.name} — ${fm(x.t)}</option>`).join('');window._cmp=a;
+$('#app').innerHTML=`<h2>مقارنة التجميعات</h2><div class="grid"><select id="c1" onchange="cmpv()">${o}</select><select id="c2" onchange="cmpv()">${o}</select></div><div id="cv" class="card" style="margin-top:14px;overflow-x:auto"></div>`;$('#c2').value=1;cmpv()};
+window.cmpv=()=>{const a=_cmp[$('#c1').value],b=_cmp[$('#c2').value],x=dec(a.code),y=dec(b.code);if(!x||!y)return;const cx=check(x),cy=check(y),w=q=>ST[worst(q)][0];
+$('#cv').innerHTML=`<table><tr><th></th><th>أ</th><th>ب</th></tr><tr><td>الاستخدام</td><td>${a.use}</td><td>${b.use}</td></tr><tr><td>السعر</td><td>${fm(a.t)}</td><td>${fm(b.t)}</td></tr><tr><td>فرق الميزانية</td><td colspan="2">${fm(Math.abs(a.t-b.t))} ${a.t>b.t?'لصالح (ب) أرخص':'لصالح (أ) أرخص'}</td></tr><tr><td>Balance</td><td>${a.s}</td><td>${b.s}</td></tr><tr><td>التوافق</td><td>${w(cx)}</td><td>${w(cy)}</td></tr>${Object.keys(CAT).filter(c=>x[c]||y[c]).map(c=>`<tr><td>${CAT[c][0]}</td><td>${x[c]?x[c].n:'—'}</td><td>${y[c]?y[c].n:'—'}</td></tr>`).join('')}<tr><td>نقاط القوة</td><td>${x.mb.mem=='DDR5'?'منصة DDR5':'سعر أقل'}${x.gpu&&y.gpu&&x.gpu.p>y.gpu.p?' · كرت أقوى':''}</td><td>${y.mb.mem=='DDR5'?'منصة DDR5':'سعر أقل'}${x.gpu&&y.gpu&&y.gpu.p>x.gpu.p?' · كرت أقوى':''}</td></tr></table>`};
+V.learn=()=>{$('#app').innerHTML=`<h2>تعلّم: مصطلحات بسيطة</h2><div class="grid">${Object.entries(GLOS).map(([k,v])=>`<div class="card"><h3>${k}</h3><p>${v}</p></div>`).join('')}</div>`};
+const TX={about:['عن KAST','KAST أداة مجانية تقترح تجميعات PC حسب ميزانيتك واستخدامك، عبر قاعدة بيانات قطع ومحرك توافق مستقل. هذه نسخة أولى ببيانات تجريبية، وتُربط لاحقًا بقاعدة بيانات ومصادر أسعار حقيقية.'],privacy:['الخصوصية','تُحفظ تفضيلاتك والتجميعات المحفوظة في متصفحك فقط (Local Storage). لا نجمع بيانات شخصية في هذه النسخة.'],terms:['الشروط','المعلومات استرشادية: الأسعار تجريبية، والتوافق يعتمد على بيانات قد تكون ناقصة. تحقق من المواصفات والأسعار قبل الشراء. روابط Amazon.sa هي روابط بحث وليست عروضًا مؤكدة.']};
+['about','privacy','terms'].forEach(k=>V[k]=()=>{$('#app').innerHTML=`<h2>${TX[k][0]}</h2><div class="card"><p>${TX[k][1]}</p></div>`});
+addEventListener('hashchange',route);route();
+</script></body></html>
